@@ -2,14 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://monsoons-blog.github.io/merch/</loc>
-    <lastmod>2026-11-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://monsoons-blog.github.io/thanks/</loc>
-    <lastmod>2026-11-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://monsoons-blog.github.io/</loc>
-    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ur"
@@ -22,7 +16,35 @@
                 />
   </url><url>
     <loc>https://monsoons-blog.github.io/notes/</loc>
-    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/tags/notes/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/tags/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ur"
+                href="https://monsoons-blog.github.io/ur/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://monsoons-blog.github.io/tags/"
+                />
+  </url><url>
+    <loc>https://monsoons-blog.github.io/notes/zine-ii-presentation/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/notes/z2_design/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/merch/</loc>
+    <lastmod>2026-11-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/thanks/</loc>
+    <lastmod>2026-11-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://monsoons-blog.github.io/tags/poetry/</loc>
     <lastmod>2026-11-12T00:00:00+00:00</lastmod>
@@ -35,19 +57,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://monsoons-blog.github.io/tags/poetry/"
-                />
-  </url><url>
-    <loc>https://monsoons-blog.github.io/tags/</loc>
-    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ur"
-                href="https://monsoons-blog.github.io/ur/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://monsoons-blog.github.io/tags/"
                 />
   </url><url>
     <loc>https://monsoons-blog.github.io/notes/z2_intro/</loc>
@@ -147,13 +156,10 @@
     <loc>https://monsoons-blog.github.io/notes/jeopardy/</loc>
     <lastmod>2025-12-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://monsoons-blog.github.io/tags/notes/</loc>
-    <lastmod>2025-12-12T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://monsoons-blog.github.io/ur/ghazal_1_hasan/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://monsoons-blog.github.io/notes/zine/</loc>
+    <loc>https://monsoons-blog.github.io/notes/zine-presentation/</loc>
     <lastmod>2025-11-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://monsoons-blog.github.io/ur/nazm_2_shahaan/</loc>

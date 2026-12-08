@@ -123,6 +123,33 @@ pre {
 .markdown-image img {
   max-width: 100%;
 }
+
+.image-gallery figure {
+  margin: 2.75em 0 3.25em;
+}
+
+.image-gallery img {
+  display: block;
+  width: 100%;
+}
+
+.image-gallery figcaption {
+  margin-top: 0.85em;
+}
+
+.image-gallery figcaption p {
+  margin-block-start: 0.65em;
+  margin-block-end: 0;
+}
+
+.image-gallery figcaption .caption-title {
+  font-weight: 600;
+  margin-block-start: 1.15em;
+}
+
+.image-gallery figcaption .caption-title:first-child {
+  margin-block-start: 0;
+}
 .anchor { 
   font-size: 100%; 
   visibility: hidden; 
