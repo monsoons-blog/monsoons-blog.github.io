@@ -43,19 +43,6 @@
     <loc>https://monsoons-blog.github.io/thanks/</loc>
     <lastmod>2026-11-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://monsoons-blog.github.io/tags/poetry/</loc>
-    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ur"
-                href="https://monsoons-blog.github.io/ur/tags/poetry/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://monsoons-blog.github.io/tags/poetry/"
-                />
-  </url><url>
     <loc>https://monsoons-blog.github.io/notes/z2_intro/</loc>
     <lastmod>2026-11-12T00:00:00+00:00</lastmod>
   </url><url>
@@ -99,6 +86,19 @@
   </url><url>
     <loc>https://monsoons-blog.github.io/poetry/edge/</loc>
     <lastmod>2026-09-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://monsoons-blog.github.io/tags/poetry/</loc>
+    <lastmod>2026-09-20T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ur"
+                href="https://monsoons-blog.github.io/ur/tags/poetry/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://monsoons-blog.github.io/tags/poetry/"
+                />
   </url><url>
     <loc>https://monsoons-blog.github.io/ur/matn_bangaya/</loc>
     <lastmod>2026-09-20T00:00:00+00:00</lastmod>

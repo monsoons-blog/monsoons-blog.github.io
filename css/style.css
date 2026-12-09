@@ -7,7 +7,7 @@ html[theme='dark-mode'] {
 
 body {
   line-height: 1;
-  font: normal 19px/2.0em 'adobe-garamond-pro', 'Garamond', 'Baskerville Old Face', 'Hoefler Text', 'Times New Roman', 'PT serif', 'Noto Nastaliq Urdu';
+  font: normal 400 19px/2.0em 'Crimson Text', Georgia, 'Times New Roman', serif;
   color: #404040;
   background: #fff;
   line-height: 1.75;
@@ -15,7 +15,7 @@ body {
 }
 
 :lang(ur) body {
-  font: normal 19px/2.0em 'Noto Nastaliq Urdu', 'adobe-garamond-pro', 'Garamond', 'Baskerville Old Face', 'Hoefler Text', 'Times New Roman', 'PT serif';
+  font: normal 19px/2.0em 'Noto Nastaliq Urdu', 'Crimson Text', Georgia, 'Times New Roman', serif;
   color: #404040;
   line-height: 1.75;
   letter-spacing: 0.01em;
@@ -106,7 +106,7 @@ p {
 }
 
 :lang(ur) p {
-  font-family: 'Noto Nastaliq Urdu';
+  font-family: 'Noto Nastaliq Urdu', 'Crimson Text', Georgia, 'Times New Roman', serif;
   font-size: 20px;
   line-height:2.5;
   margin-block-start: 1.5em;
@@ -434,7 +434,7 @@ nav.navigation a.button {
   font-size: 32px;
   font-weight: 400;
   line-height: 48px;
-  font-family: 'Noto Nastaliq Urdu';
+  font-family: 'Noto Nastaliq Urdu', 'Crimson Text', Georgia, 'Times New Roman', serif;
 }
 
 
@@ -447,11 +447,6 @@ nav.navigation a.button {
   #single .title {
     font-size: 24px;
     line-height: 32px;
-  }
-  #single .content.content-narrow {
-    width: 100%;
-    max-width: 100%;
-    margin-inline-end: 0;
   }
 }
 
@@ -481,11 +476,12 @@ nav.navigation a.button {
   margin-top: 36px;
 }
 
-/* Prose, short story, and mazmoon: keep the line length to 70% of the page on desktop */
+/* Notes and prose: a centered reading column on desktop. Mobile keeps the full-width padding. */
 @media (min-width: 701px) {
-  #single .content.content-narrow {
-    max-width: 70%;
-    margin-inline-end: auto;
+  #single.reading {
+    box-sizing: border-box;
+    max-width: 48rem;
+    margin-inline: auto;
   }
 }
 

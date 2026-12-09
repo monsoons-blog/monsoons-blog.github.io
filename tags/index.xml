@@ -17,15 +17,6 @@
     </item>
     
     <item>
-      <title>Poetry</title>
-      <link>https://monsoons-blog.github.io/tags/poetry/</link>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://monsoons-blog.github.io/tags/poetry/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Prose</title>
       <link>https://monsoons-blog.github.io/tags/prose/</link>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
@@ -40,6 +31,15 @@
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
       
       <guid>https://monsoons-blog.github.io/tags/ghazal/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Poetry</title>
+      <link>https://monsoons-blog.github.io/tags/poetry/</link>
+      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://monsoons-blog.github.io/tags/poetry/</guid>
       <description></description>
     </item>
     
